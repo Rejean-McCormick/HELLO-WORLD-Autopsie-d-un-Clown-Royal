@@ -3,6 +3,12 @@
 
 **HELLO WORLD** est un album conceptuel en français construit comme une **autopsie chantée de King Klown**.
 
+## Écouter l’album
+
+[**HELLO WORLD — Playlist Suno**](https://suno.com/playlist/0a667dce-660e-4a36-bf35-a704bdf2b187)
+
+---
+
 Mais ce dépôt n’est pas seulement le dossier d’un album terminé ou en cours de production. Il sert aussi de **template de travail pour construire une œuvre conceptuelle complexe avec l’aide d’outils d’IA**, tout en gardant un canon clair, des contraintes explicites, des voix distinctes, des motifs cohérents et une trace exploitable de l’architecture créative.
 
 ---
@@ -220,7 +226,7 @@ La chanson n’a pas besoin de l’être de la même manière.
 
 ```text
 .
-├── 00_README.md
+├── README.md
 ├── 01_CURRENT_CANON.md
 ├── 02_ALBUM_THESIS.md
 ├── 03_NARRATIVE_THREADS.md
@@ -300,6 +306,15 @@ Il cherche à préserver :
 Autrement dit :
 
 > **le but n’est pas seulement de se souvenir de l’histoire, mais de se souvenir de la manière dont l’œuvre doit penser.**
+
+---
+
+## Point d’entrée du repository
+
+`README.md` est désormais le **seul README du projet**.  
+Il consolide la présentation publique de l’album et l’explication du template de travail.
+
+Les fichiers numérotés `01` à `13` sont des documents spécialisés : canon, thèse, fils narratifs, voix, morceaux, langage, motifs, cosmologie, finale, principes, contraintes et index RAG.
 
 ---
 
